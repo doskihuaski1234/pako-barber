@@ -1,0 +1,10 @@
+.snapshots/
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+backend/backups/
+test-results/
+playwright-report/
+*.log
